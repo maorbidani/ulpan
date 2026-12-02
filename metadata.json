@@ -1,0 +1,6 @@
+{
+  "name": "Adigal Studio - עדי בנימין",
+  "description": "אולפן הקלטות מקצועי בנתיבות – הקלטת שירים לאירועים, בת ובר מצווה, חתנים, הפקות משפחתיות וכתיבת שירים למפעילות וריתמיקאיות.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
